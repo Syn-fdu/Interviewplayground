@@ -1,0 +1,82 @@
+{
+  "manifest_version": "3.4",
+  "dataset_id": "ai_developer_interviews",
+  "dataset_release_version": "v3.4-reconstructed-outline",
+  "record_count": 24,
+  "respondent_profile_count": 24,
+  "interview_outline_count": 24,
+  "output_sha256": {
+    "interview_records.json": "af1acf397e4df71da00d1063d5879c1cc14147b31740ea3d9094269c58c63ddb",
+    "respondent_profiles.json": "fd8872caa9db69b35ce71a4765350628e7fdadd129d9307355611adf7dab70ac",
+    "interview_outlines.json": "f26427fae938c5844a0d4e81e86a4c43d663a165dde2b8b18081aa07716da139",
+    "memorybank.json": "68b9130f5138d931c4b8754971a3e8825bbebb28cf90d3efcba1e987d6ef49ed"
+  },
+  "schema_policy": "records_profiles_outlines_independent_four_field_outline_reconstruction",
+  "manual_review_completed": false,
+  "privacy_review_completed": false,
+  "approved_for_external_model_api": false,
+  "approved_for_public_release": false,
+  "verified_public_outline": false,
+  "original_manifest_audit_status": "available_in_original_source_archive",
+  "public_outline_human_review_completed": false,
+  "outline_reconstruction_completed": true,
+  "outline_reconstruction_review_required": true,
+  "outlines_with_questions": 24,
+  "memorybank_review_batch_01": {
+    "reviewed_dialogue_ids": [
+      "AI_DEVELOPER_INTERVIEWS_01",
+      "AI_DEVELOPER_INTERVIEWS_10",
+      "AI_DEVELOPER_INTERVIEWS_11",
+      "AI_DEVELOPER_INTERVIEWS_12",
+      "AI_DEVELOPER_INTERVIEWS_13",
+      "AI_DEVELOPER_INTERVIEWS_14",
+      "AI_DEVELOPER_INTERVIEWS_15",
+      "AI_DEVELOPER_INTERVIEWS_16",
+      "AI_DEVELOPER_INTERVIEWS_17",
+      "AI_DEVELOPER_INTERVIEWS_18"
+    ],
+    "reviewed_interviews": 10,
+    "reviewed_entries": 469,
+    "unreviewed_interviews": 14,
+    "unreviewed_entries": 664,
+    "mixed_role_items_quarantined": 1,
+    "semantic_review_complete": false
+  },
+  "memorybank_semantic_review_complete": false,
+  "memorybank_respondent_turn_review_complete": false,
+  "memorybank_review_batch_02": {
+    "reviewed_dialogue_ids": [
+      "AI_DEVELOPER_INTERVIEWS_02",
+      "AI_DEVELOPER_INTERVIEWS_03",
+      "AI_DEVELOPER_INTERVIEWS_04",
+      "AI_DEVELOPER_INTERVIEWS_05",
+      "AI_DEVELOPER_INTERVIEWS_06"
+    ],
+    "reviewed_interviews": 5,
+    "reviewed_entries": 203,
+    "runtime_eligible_entries": 188,
+    "acknowledgment_only_entries": 13,
+    "nonfact_entries": 2,
+    "mixed_role_turn_candidates_quarantined": 4,
+    "unreviewed_interviews": 9,
+    "unreviewed_entries": 461,
+    "semantic_review_complete": false
+  },
+  "memorybank_review_batch_03": {
+    "reviewed_dialogue_ids": [
+      "AI_DEVELOPER_INTERVIEWS_07",
+      "AI_DEVELOPER_INTERVIEWS_08",
+      "AI_DEVELOPER_INTERVIEWS_09",
+      "AI_DEVELOPER_INTERVIEWS_19",
+      "AI_DEVELOPER_INTERVIEWS_20"
+    ],
+    "reviewed_interviews": 5,
+    "reviewed_entries": 235,
+    "runtime_eligible_entries": 195,
+    "acknowledgment_only_entries": 23,
+    "nonruntime_context_entries": 17,
+    "unreviewed_interviews": 4,
+    "unreviewed_entries": 226,
+    "semantic_review_complete": false
+  }
+}

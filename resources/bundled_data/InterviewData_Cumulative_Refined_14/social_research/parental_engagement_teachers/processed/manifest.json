@@ -1,0 +1,41 @@
+{
+  "manifest_version": "3.4",
+  "dataset_id": "parental_engagement_teachers",
+  "dataset_release_version": "v3.4-reconstructed-outline",
+  "record_count": 9,
+  "respondent_profile_count": 9,
+  "interview_outline_count": 9,
+  "output_sha256": {
+    "interview_records.json": "8c9b3f82139a54265db52015831f3cee86a4d29996b456212c2587b3755cb9be",
+    "respondent_profiles.json": "aa57a7d57f19b51ee633acb221dde313e515f46f466a5afff111737b7981a5bb",
+    "interview_outlines.json": "e3c36cb09ac8366bff148f95ed150a8d3e13f2ca6299111af78a34f2c6baea0d",
+    "memorybank.json": "22ecbe153876be2c475e9606a59810ed33dd7e3f4062108d43a3a8a681cc4c82"
+  },
+  "schema_policy": "records_profiles_outlines_independent_four_field_outline_reconstruction",
+  "manual_review_completed": false,
+  "privacy_review_completed": false,
+  "approved_for_external_model_api": false,
+  "approved_for_public_release": false,
+  "verified_public_outline": false,
+  "original_manifest_audit_status": "available_in_original_source_archive",
+  "public_outline_human_review_completed": false,
+  "outline_reconstruction_completed": true,
+  "outline_reconstruction_review_required": true,
+  "outlines_with_questions": 9,
+  "memorybank_schema_version": "memorybank.context.v1",
+  "memorybank_semantic_review_complete": false,
+  "memorybank_record_count": 9,
+  "memorybank_respondent_entry_count": 232,
+  "memorybank_reviewed_dialogues": [
+    "parental_engagement_teachers_A",
+    "parental_engagement_teachers_B",
+    "parental_engagement_teachers_C",
+    "parental_engagement_teachers_D",
+    "parental_engagement_teachers_E",
+    "parental_engagement_teachers_F",
+    "parental_engagement_teachers_G",
+    "parental_engagement_teachers_H",
+    "parental_engagement_teachers_I"
+  ],
+  "memorybank_respondent_turn_review_complete": true
+}

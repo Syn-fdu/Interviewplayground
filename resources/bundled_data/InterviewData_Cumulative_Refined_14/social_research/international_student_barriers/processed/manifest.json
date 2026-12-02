@@ -1,0 +1,42 @@
+{
+  "manifest_version": "3.4",
+  "dataset_id": "international_student_barriers",
+  "dataset_release_version": "v3.4-reconstructed-outline",
+  "record_count": 10,
+  "respondent_profile_count": 10,
+  "interview_outline_count": 10,
+  "output_sha256": {
+    "interview_records.json": "47a16cde5f9dd609892629e03d2c28b0c85e04c3373cec293480dbf11707dc55",
+    "respondent_profiles.json": "af74b8634f5ebb25c4d77678467436c61103963bb17ef8c64a2c83ec1756f9eb",
+    "interview_outlines.json": "30b25e41bf95e62bfad9bcf643ae9e09d88c3b72594ca31612f68a861d98a1f4",
+    "memorybank.json": "c411cce20d04901740bf7bc147c09f8127cc23141e4bec3c3a6b51a06113dce3"
+  },
+  "schema_policy": "records_profiles_outlines_independent_four_field_outline_reconstruction",
+  "manual_review_completed": false,
+  "privacy_review_completed": false,
+  "approved_for_external_model_api": false,
+  "approved_for_public_release": false,
+  "verified_public_outline": false,
+  "original_manifest_audit_status": "available_in_original_source_archive",
+  "public_outline_human_review_completed": false,
+  "outline_reconstruction_completed": true,
+  "outline_reconstruction_review_required": true,
+  "outlines_with_questions": 10,
+  "memorybank_schema_version": "memorybank.context.v1",
+  "memorybank_semantic_review_complete": false,
+  "memorybank_record_count": 10,
+  "memorybank_respondent_entry_count": 239,
+  "memorybank_reviewed_dialogues": [
+    "INTERNATIONAL_STUDENT_BARRIERS_P10",
+    "INTERNATIONAL_STUDENT_BARRIERS_P2",
+    "INTERNATIONAL_STUDENT_BARRIERS_P3",
+    "INTERNATIONAL_STUDENT_BARRIERS_P4",
+    "INTERNATIONAL_STUDENT_BARRIERS_P5",
+    "INTERNATIONAL_STUDENT_BARRIERS_P6",
+    "INTERNATIONAL_STUDENT_BARRIERS_P7",
+    "INTERNATIONAL_STUDENT_BARRIERS_P8",
+    "INTERNATIONAL_STUDENT_BARRIERS_P9",
+    "INTERNATIONAL_STUDENT_BARRIERS_P1"
+  ],
+  "memorybank_respondent_turn_review_complete": true
+}

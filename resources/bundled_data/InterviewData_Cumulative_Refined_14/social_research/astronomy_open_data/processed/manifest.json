@@ -1,0 +1,43 @@
+{
+  "manifest_version": "3.4",
+  "dataset_id": "astronomy_open_data",
+  "dataset_release_version": "v3.4-reconstructed-outline",
+  "record_count": 11,
+  "respondent_profile_count": 11,
+  "interview_outline_count": 11,
+  "output_sha256": {
+    "interview_records.json": "987d0c7fefe420a1250026f22ba6fb634c061fab081ee3bc29ea0bb0667ce64e",
+    "respondent_profiles.json": "db2962ce4af180feb82f8ab74b06dce6128969ed3302946ca519d8767f2571ec",
+    "interview_outlines.json": "d30528a7cbb5b8330ae680d6fff31a08c697d2d5de27d591d7655d6da4672b45",
+    "memorybank.json": "a49c5f7cb32e61ac950afd1288bc71f8f4ab7fab61b8f9993500fe5ed521433a"
+  },
+  "schema_policy": "records_profiles_outlines_independent_four_field_outline_reconstruction",
+  "manual_review_completed": false,
+  "privacy_review_completed": false,
+  "approved_for_external_model_api": false,
+  "approved_for_public_release": false,
+  "verified_public_outline": false,
+  "original_manifest_audit_status": "available_in_original_source_archive",
+  "public_outline_human_review_completed": false,
+  "outline_reconstruction_completed": true,
+  "outline_reconstruction_review_required": true,
+  "outlines_with_questions": 11,
+  "memorybank_schema_version": "memorybank.context.v1",
+  "memorybank_semantic_review_complete": false,
+  "memorybank_record_count": 11,
+  "memorybank_respondent_entry_count": 203,
+  "memorybank_reviewed_dialogues": [
+    "ASTRONOMY_OPEN_DATA_P4",
+    "ASTRONOMY_OPEN_DATA_P5",
+    "ASTRONOMY_OPEN_DATA_P6",
+    "ASTRONOMY_OPEN_DATA_P7",
+    "ASTRONOMY_OPEN_DATA_P8",
+    "ASTRONOMY_OPEN_DATA_P9",
+    "ASTRONOMY_OPEN_DATA_P10",
+    "ASTRONOMY_OPEN_DATA_P11",
+    "ASTRONOMY_OPEN_DATA_P12",
+    "ASTRONOMY_OPEN_DATA_P13",
+    "ASTRONOMY_OPEN_DATA_P14"
+  ],
+  "memorybank_respondent_turn_review_complete": true
+}

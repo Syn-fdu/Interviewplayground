@@ -1,0 +1,113 @@
+{
+  "manifest_version": "3.4",
+  "dataset_id": "oss_dependency_security",
+  "dataset_release_version": "v3.4-reconstructed-outline",
+  "record_count": 17,
+  "respondent_profile_count": 17,
+  "interview_outline_count": 17,
+  "output_sha256": {
+    "interview_records.json": "41af22d83ab05a84d440240399dbebf912a6f638418d3f1cb90c6d11b220d59b",
+    "respondent_profiles.json": "53344e90d718c7233cbcb93feb984b6730d04cdfe5666513b0331263ee82f51d",
+    "interview_outlines.json": "d0b4332a1a6f26973644b23e6e533b877eb61d8cec353c78c847945c5cb10f49",
+    "memorybank.json": "0ea09f842122a6718ffd03a500199200fbbc2b55c0256faed7e0e1fa1effc837"
+  },
+  "schema_policy": "records_profiles_outlines_independent_four_field_outline_reconstruction",
+  "manual_review_completed": false,
+  "privacy_review_completed": false,
+  "approved_for_external_model_api": false,
+  "approved_for_public_release": false,
+  "verified_public_outline": false,
+  "original_manifest_audit_status": "available_in_original_source_archive",
+  "public_outline_human_review_completed": false,
+  "outline_reconstruction_completed": true,
+  "outline_reconstruction_review_required": true,
+  "outlines_with_questions": 17,
+  "memorybank_reviewed_dialogues": [
+    "oss_dependency_security_P12",
+    "oss_dependency_security_P05",
+    "oss_dependency_security_P03",
+    "oss_dependency_security_P07",
+    "oss_dependency_security_P04",
+    "oss_dependency_security_P08",
+    "oss_dependency_security_P14",
+    "oss_dependency_security_P18",
+    "oss_dependency_security_P17",
+    "oss_dependency_security_P06",
+    "oss_dependency_security_P21",
+    "oss_dependency_security_P19",
+    "oss_dependency_security_P10",
+    "oss_dependency_security_P20",
+    "oss_dependency_security_P11",
+    "oss_dependency_security_P16"
+  ],
+  "memorybank_semantic_review_complete": false,
+  "memorybank_respondent_turn_review_complete": false,
+  "memorybank_reconstructed_from_v34_source": true,
+  "memorybank_P05_reviewed_entries": 22,
+  "memorybank_P13_role_audit": "candidate_inversion_not_applied",
+  "memorybank_review_batch_01": {
+    "batch_id": "oss_batch01_P03_P07_P04_P08_P14",
+    "reviewed_dialogue_ids": [
+      "oss_dependency_security_P03",
+      "oss_dependency_security_P07",
+      "oss_dependency_security_P04",
+      "oss_dependency_security_P08",
+      "oss_dependency_security_P14"
+    ],
+    "reviewed_interviews": 5,
+    "reviewed_entries": 117,
+    "semantic_review_complete": false,
+    "independent_semantic_acceptance": false
+  },
+  "memorybank_review_batch_02": {
+    "batch_id": "oss_batch02_P18_P17_P06_P21_P19",
+    "reviewed_dialogue_ids": [
+      "oss_dependency_security_P18",
+      "oss_dependency_security_P17",
+      "oss_dependency_security_P06",
+      "oss_dependency_security_P21",
+      "oss_dependency_security_P19"
+    ],
+    "reviewed_interviews": 5,
+    "reviewed_respondent_entries": 132,
+    "embedded_role_candidates_quarantined": 3,
+    "semantic_review_complete": false,
+    "independent_semantic_acceptance": false
+  },
+  "memorybank_review_batch_03": {
+    "batch_id": "oss_batch03_P10_P20_P11_P16",
+    "reviewed_dialogue_ids": [
+      "oss_dependency_security_P10",
+      "oss_dependency_security_P20",
+      "oss_dependency_security_P11",
+      "oss_dependency_security_P16"
+    ],
+    "reviewed_interviews": 4,
+    "reviewed_respondent_entries": 93,
+    "nonfact_interactions_retained_but_not_runtime_eligible": 24,
+    "embedded_role_candidates_quarantined": 0,
+    "semantic_review_complete": false,
+    "independent_semantic_acceptance": false
+  },
+  "memorybank_final_audit": {
+    "audit_id": "oss_final_audit_after_batch03",
+    "full_dialogue_reviewed": 16,
+    "total_dialogues": 17,
+    "respondent_labelled_turns_reviewed": 387,
+    "segmented_embedded_respondent_answers": 3,
+    "P05_mixed_turn_resolved_by_speaker_marker": true,
+    "P13_role_attribution_resolved": false,
+    "P13_role_anomalies_pending": 33,
+    "context_linked_unreviewed_entries": 0,
+    "independent_semantic_acceptance": false,
+    "playground_import_test": "not_run"
+  },
+  "memorybank_second_pass_source_fidelity_audit": {
+    "audit_id": "oss_second_pass_source_fidelity_review",
+    "runtime_entries_checked": 299,
+    "conservative_wording_corrections": 3,
+    "unresolved_numeric_mismatches": 0,
+    "invalid_runtime_source_references": 0,
+    "independent_semantic_acceptance": false
+  }
+}
